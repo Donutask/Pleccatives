@@ -1,0 +1,14 @@
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/bin/Debug/net10.0/pleccative-numbers
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/bin/Debug/net10.0/pleccative-numbers.deps.json
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/bin/Debug/net10.0/pleccative-numbers.runtimeconfig.json
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/bin/Debug/net10.0/pleccative-numbers.dll
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/bin/Debug/net10.0/pleccative-numbers.pdb
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/pleccative-numbers.GeneratedMSBuildEditorConfig.editorconfig
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/pleccative-numbers.AssemblyInfoInputs.cache
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/pleccative-numbers.AssemblyInfo.cs
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/pleccative-numbers.csproj.CoreCompileInputs.cache
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/pleccative-numbers.dll
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/refint/pleccative-numbers.dll
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/pleccative-numbers.pdb
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/pleccative-numbers.genruntimeconfig.cache
+/Users/charles/Documents/Personal/Developer/pleccative/pleccative-numbers/obj/Debug/net10.0/ref/pleccative-numbers.dll
